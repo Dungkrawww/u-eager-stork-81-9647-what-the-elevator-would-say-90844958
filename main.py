@@ -3,6 +3,9 @@
 
 Writes the funniest thing a talking elevator could say, in the
 elevator's own voice, to /output/entry.txt (and prints it).
+
+The joke: the elevator "accidentally" delivers you to your ex's
+floor every week — 75 characters, one line, deadpan denial.
 """
 
 import os
